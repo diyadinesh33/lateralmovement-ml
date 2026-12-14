@@ -1,0 +1,4 @@
+"Model","PR_AUC","ROC_AUC","Best_F1","Precision_at_BestF1","Recall_at_BestF1","Recall_Top50","Recall_Top100","Num_Features","Train_Sec"
+"Full Features (19)",0.4886,0.9961,0.5455,1,0.375,0.75,0.75,19,3.61
+"Pruned Features (10)",0.4656,0.9341,0.5455,1,0.375,0.875,0.875,10,3.35
+"PCA Components (8)",0.4422,0.9972,0.5455,1,0.375,0.625,0.875,8,4.93

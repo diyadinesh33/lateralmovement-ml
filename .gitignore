@@ -1,0 +1,5 @@
+data/
+outputs/*.rds
+.Rhistory
+.RData
+.Rproj.user/

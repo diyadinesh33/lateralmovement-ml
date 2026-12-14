@@ -1,0 +1,11 @@
+"Feature","Importance"
+"user_hour_logins",0.000569897414180131
+"dst_hour_unique_users",0.000267179985387516
+"time_since_prev",0.000209617109997823
+"user_hour_unique_dst",0.000186721714137093
+"user_cum_logins",0.000144379727203428
+"user_fail_rate",0.000100192668805308
+"is_remote",4.4942718948407e-05
+"hour_of_day",4.41820749020361e-05
+"is_logon_orient",2.76985410176228e-05
+"is_network_logon",1.12471140151349e-05
